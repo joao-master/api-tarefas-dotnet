@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+
+# Banco SQLite local (criado ao rodar a API, não vai para o GitHub)
+*.db
+*.db-shm
+*.db-wal
